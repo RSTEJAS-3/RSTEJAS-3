@@ -3,6 +3,7 @@
 
 ![Developer Command Interface](assets/command-interface.svg)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-VISIT_WEBSITE-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://tejas-rs-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-137eab?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tejas-r-s-a991a9280)
 [![GitHub](https://img.shields.io/badge/GitHub-REPOSITORIES-152c3c?style=for-the-badge&logo=github)](https://github.com/RSTEJAS-3?tab=repositories)
 [![IEEE](https://img.shields.io/badge/IEEE-RESEARCH-00629B?style=for-the-badge&logo=ieee)](https://ieeexplore.ieee.org/document/10544053)
