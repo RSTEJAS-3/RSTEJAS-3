@@ -85,9 +85,14 @@
       <path d="M0 -46 L40 -23 L40 23 L0 46 L-40 23 L-40 -23Z"
             fill="#123e50" stroke="#67e8f9" stroke-width="2"/>
 
-      <path d="M-22 -16H22 M0 -16V23 M-30 26H30"
-            stroke="#b6f8ff" stroke-width="5"
-            fill="none" stroke-linecap="round"/>
+      <text x="0" y="6"
+        text-anchor="middle"
+        font-family="Arial,Helvetica,sans-serif"
+        font-size="21"
+        font-weight="bold"
+        letter-spacing="2"
+        fill="#b6f8ff">RSTJ
+      </text>
 
       <circle r="67" fill="none" stroke="#b9f8ff" opacity=".2">
         <animate attributeName="opacity"
