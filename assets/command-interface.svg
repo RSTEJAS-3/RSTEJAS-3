@@ -1,0 +1,246 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title desc">
+  <title id="title">Tejas R S - Developer Command Interface</title>
+  <desc id="desc">Animated futuristic developer interface.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071b29"/>
+      <stop offset=".56" stop-color="#07121d"/>
+      <stop offset="1" stop-color="#0b2330"/>
+    </linearGradient>
+
+    <radialGradient id="halo">
+      <stop stop-color="#2bd6f4" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#2bd6f4" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#62c5db" stroke-opacity=".08"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect width="960" height="370" rx="13"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <rect width="960" height="370" fill="url(#bg)"/>
+    <rect width="960" height="370" fill="url(#grid)"/>
+    <circle cx="205" cy="193" r="184" fill="url(#halo)"/>
+
+    <path d="M13 82V13H83 M877 13H947V82 M13 288V357H83 M877 357H947V288"
+          fill="none" stroke="#48dcf2" stroke-width="2"/>
+
+    <path d="M28 57H932 M28 326H932" stroke="#286072"/>
+    <path d="M28 57H185 M782 326H932" stroke="#51dffa" stroke-width="2"/>
+
+    <g font-family="monospace" font-size="12" letter-spacing="1.8" fill="#81b9c8">
+      <text x="31" y="37">RSTJ / DEVELOPER INTERFACE</text>
+      <text x="929" y="37" text-anchor="end" fill="#54e4bb">SYSTEM ONLINE</text>
+      <text x="31" y="347">PYTHON / INTELLIGENCE / WEB ENGINEERING</text>
+      <text x="929" y="347" text-anchor="end">INTERFACE 01</text>
+    </g>
+
+    <!-- Animated energy core -->
+
+    <g transform="translate(205 192)">
+
+      <circle r="132" fill="none" stroke="#265365"/>
+
+      <circle r="121" stroke="#56dcf7" stroke-width="2"
+              stroke-dasharray="3 12" fill="none"/>
+
+      <g fill="none" stroke="#4ddfff" stroke-width="4">
+        <path d="M-107 0A107 107 0 0 1 -42 -98
+                 M42 -98A107 107 0 0 1 107 0
+                 M107 0A107 107 0 0 1 42 98
+                 M-42 98A107 107 0 0 1 -107 0"/>
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="0" to="360"
+                          dur="18s"
+                          repeatCount="indefinite"/>
+      </g>
+
+      <g fill="none" stroke="#deb368" stroke-width="3">
+        <path d="M-93 0A93 93 0 0 1 0 -93
+                 M93 0A93 93 0 0 1 0 93"/>
+        <animateTransform attributeName="transform"
+                          type="rotate"
+                          from="360" to="0"
+                          dur="12s"
+                          repeatCount="indefinite"/>
+      </g>
+
+      <circle r="78" fill="#0a2736"
+              stroke="#70eaff"
+              stroke-width="1.5"
+              stroke-dasharray="11 5"/>
+
+      <path d="M0 -65 L56 -32 L56 32 L0 65 L-56 32 L-56 -32Z"
+            fill="#09212e" stroke="#5ae1ff" stroke-width="1.5"/>
+
+      <path d="M0 -46 L40 -23 L40 23 L0 46 L-40 23 L-40 -23Z"
+            fill="#123e50" stroke="#67e8f9" stroke-width="2"/>
+
+      <path d="M-22 -16H22 M0 -16V23 M-30 26H30"
+            stroke="#b6f8ff" stroke-width="5"
+            fill="none" stroke-linecap="round"/>
+
+      <circle r="67" fill="none" stroke="#b9f8ff" opacity=".2">
+        <animate attributeName="opacity"
+                 values=".15;.8;.15"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+    </g>
+
+    <!-- Developer identity -->
+
+    <path d="M319 96H348L372 120H397
+             M319 288H348L372 264H397"
+          fill="none" stroke="#277183" stroke-width="1.4"/>
+
+    <g font-family="Arial,Helvetica,sans-serif" fill="#e8f7ff">
+
+      <text x="405" y="107"
+            font-family="monospace"
+            font-size="13"
+            letter-spacing="2.1"
+            fill="#6ddcf1">
+        IDENTITY VERIFIED
+      </text>
+
+      <text x="402" y="164"
+            font-size="49"
+            font-weight="700"
+            letter-spacing="1.3">
+        TEJAS R S
+      </text>
+
+      <rect x="405" y="181" width="495" height="2" fill="#50e3ff"/>
+
+      <text x="405" y="214" font-size="25" font-weight="600" fill="#77e9ff">
+        Generative AI &amp; Python
+      </text>
+
+      <text x="405" y="244" font-size="25" font-weight="600" fill="#77e9ff">
+        Full Stack Developer
+      </text>
+
+      <text x="405" y="278" font-size="15" fill="#b1cbd7">
+        Building intelligent systems and modern applications.
+      </text>
+
+    </g>
+
+    <!-- Technology modules -->
+
+    <g font-family="monospace" font-size="11" font-weight="bold">
+
+      <rect x="405" y="291" width="126" height="24"
+            rx="4" fill="#123445" stroke="#3b92a9"/>
+
+      <text x="468" y="307" text-anchor="middle" fill="#a3f3ff">
+        GENERATIVE AI
+      </text>
+
+      <rect x="542" y="291" width="126" height="24"
+            rx="4" fill="#123445" stroke="#3b92a9"/>
+
+      <text x="605" y="307" text-anchor="middle" fill="#a3f3ff">
+        PYTHON / API
+      </text>
+
+      <rect x="679" y="291" width="126" height="24"
+            rx="4" fill="#123445" stroke="#3b92a9"/>
+
+      <text x="742" y="307" text-anchor="middle" fill="#a3f3ff">
+        FULL STACK
+      </text>
+
+    </g>
+
+    <!-- Animated startup sequence -->
+
+    <g opacity="0">
+
+      <animate attributeName="opacity"
+               values="1;1;0;0"
+               keyTimes="0;.78;1;1"
+               dur="3.8s"
+               begin="0s"
+               fill="freeze"/>
+
+      <rect width="960" height="370" fill="#06121c"/>
+      <rect width="960" height="370" fill="url(#grid)"/>
+
+      <path d="M22 80V22H80 M880 22H938V80
+               M22 290V348H80 M880 348H938V290"
+            fill="none" stroke="#52d9f2" stroke-width="2"/>
+
+      <g font-family="monospace" text-anchor="middle">
+
+        <text x="480" y="68" font-size="13"
+              letter-spacing="3" fill="#70b9ce">
+          RSTJ / STARTUP SEQUENCE
+        </text>
+
+        <text x="480" y="126" font-size="29"
+              font-weight="bold" fill="#98f1ff">
+          INITIALIZING INTERFACE
+        </text>
+
+        <g font-size="15" fill="#b4d9e4">
+
+          <text x="480" y="172" opacity="0">
+            [ OK ] LOADING DEVELOPER IDENTITY
+            <animate attributeName="opacity"
+                     from="0" to="1"
+                     dur=".3s" begin=".25s"
+                     fill="freeze"/>
+          </text>
+
+          <text x="480" y="202" opacity="0">
+            [ OK ] CONNECTING PROJECT MODULES
+            <animate attributeName="opacity"
+                     from="0" to="1"
+                     dur=".3s" begin="1s"
+                     fill="freeze"/>
+          </text>
+
+          <text x="480" y="232" opacity="0">
+            [ OK ] INTERFACE READY
+            <animate attributeName="opacity"
+                     from="0" to="1"
+                     dur=".3s" begin="1.75s"
+                     fill="freeze"/>
+          </text>
+
+        </g>
+
+        <rect x="255" y="266" width="450" height="5"
+              rx="2" fill="#1b3746"/>
+
+        <rect x="255" y="266" width="0" height="5"
+              rx="2" fill="#53e5fa">
+          <animate attributeName="width"
+                   from="0" to="450"
+                   dur="2.7s" begin=".1s"
+                   fill="freeze"/>
+        </rect>
+
+        <text x="480" y="303" font-size="11"
+              letter-spacing="2" fill="#6fb5c5">
+          ESTABLISHING CONNECTION
+        </text>
+
+      </g>
+
+    </g>
+
+  </g>
+</svg>
